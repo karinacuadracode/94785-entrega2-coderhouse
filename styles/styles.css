@@ -1,0 +1,79 @@
+/*body*/
+body {
+    font-family: "Noto Sans", sans-serif;
+    background-color: #F9F6F0;
+    color: #2A1E17;
+}
+
+/*----------------------header----------------------*/
+header {
+    background-color: #FFFFFF;
+    text-align: center;
+}
+
+h1 {
+    font-size: 2.2rem;  
+    font-weight: 700;  
+    color: #2A1E17;
+    background-color: #C8A88D;
+    text-align: center;
+}
+
+p {
+    font-size: 1rem; 
+}
+
+nav ul {
+    list-style-type: none;
+    justify-content: center;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #8C3A38;
+}
+
+/*----------------------main----------------------*/
+h2 {
+    font-size: 1.6rem;
+    font-weight: 600;
+    color: #2A1E17;
+}
+
+h3 {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: #8C3A38;
+}
+
+/*productos destacados*/
+.destacado {
+    font-weight: 600;
+    color: #c65b59;
+}
+
+
+/*----------------------footer----------------------*/
+footer {
+    background-color: #C8A88D;
+    color: #2A1E17;
+}
+
+footer ul {
+    list-style: none;
+}
+
+footer a {
+    text-decoration: none;
+    color: #8C3A38;
+}
+
+footer h3 {
+    font-size: 1.1rem;
+    color: #2A1E17;
+}
+
+footer p {
+    text-align: center;
+    color: #654B38;
+}

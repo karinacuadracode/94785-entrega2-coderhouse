@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi primer proyecto en Coderhouse</title>
+   
+    <!--Google Fonts-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">  
+        
+    <!--CSS-->
+    <link rel="stylesheet" href="styles/styles.css">
+</head>
+
+<body>
+    <header>
+        <!-- 1. LOGO / IMAGEN DE MARCA (Al principio del header) -->
+        <a href="#"> <img src="images/logo.png" alt="Logo Esencia" width="150"></a>
+        <!--h1 a h6 títulos-->
+        
+        <h1>Cada momento tiene su propia esencia</h1>
+        <p>Descubrí fragancias y encontrá el aroma ideal para cada ocasión.</p>
+
+        <!--h1 es el título principal de la página. solo se puede poner una vez por archivo HTML-->
+        <!--h2 puede funcionar como título de secciones-->
+        <!--h3 título para pequeñas secciones: cards, articulos-->
+        <!--texto común y corriente-->
+
+        <nav> <!--nav es para indicarle a google que los enlaces son un navegador-->
+            <ul>
+                <li><a href="#">Inicio</a></li> <!--Poner el inicio para que los usuarios tengan el botón disponible además de que esté en el logo-->
+                <li><a href="pages/contacto.html">Contacto</a></li>
+                <li><a href="pages/productos.html">Productos</a></li>                
+                <li><a href="pages/perfil-olfativo.html">Perfil olfativo</a></li>
+                <li><a href="pages/sobre-nosotros.html">Sobre nosotros</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section> <!--se usan las que sean necesarias-->
+            <h2>Productos destacados de la semana</h2>
+            <div>
+                <article> <!--contenido con sentido para la página-->
+                    <h3 class ="destacado">Libre Berry Crush | YSL</h3>
+                    <figure>
+                        <img src="images/libre-berry-crush.jpg" alt="Versión Berry Crush de Libre"> <!--'alt: describe a la imagen'-->
+                        <figcaption class ="destacado">Yves Saint Laurent Libre Berry Crush Eau de Parfum le invita a abrazar una nueva
+                            libertad floral afrutada con un toque irresistible. Experimente el equilibrio perfecto de
+                            jugosa dulzura y cremosa sensualidad, que la hacen ideal para cualquier ocasión.
+                        </figcaption>
+                    </figure>
+                </article>
+
+                <article>
+                    <h3 class ="destacado">La vie est belle | Lancôme</h3>
+                    <figure>
+                        <img src="images/la-vie-est-belle.jpg" alt="La vie est belle">
+                        <figcaption class ="destacado">La Vie Est Belle de Lancôme es una de las fragancias más icónicas y vendidas del
+                            mundo en la perfumería de diseñador. Su nombre se traduce del francés como "la vida es
+                            bella" y está concebida como una declaración universal de alegría, feminidad y libertad.
+                        </figcaption>
+                    </figure>
+                </article>
+            </div>
+        </section>
+
+        <section>
+            <h2>Promociones</h2>
+            <p>Contamos con descuentos en tarjetas bancarias, cuotas sin interés y 10% de descuento pagando con transferencia.</p>
+        </section>
+
+        <section>
+            <h2>Armar mi perfil olfativo</h2>
+            <p>¿Te gustaría empezar a armar tu perfil olfativo? Te asesoramos paso a paso.</p>
+        </section>
+
+        <section>
+            <h2>Recomendaciones rápidas</h2>
+            <p>Según clima, actividad, precios.</p>
+        </section>
+
+    </main>
+
+    <footer>
+        <div> <!--se encierran dos 'div' de lista en un div más grande porque tienen relación entre sí-->
+            <div> <!--encierra contenido/elementos que tienen que ver entre sí-->
+                <h3>Nuestras redes sociales</h3>
+                <ul> <!--Contiene el listado-->
+                    <li><a href="https://www.instagram.com" target="_blank">Instagram</a></li>
+                    <!--Elementos del listado-->
+                    <li><a href="https://x.com" target="_blank">X</a></li>
+                    <!--'target="_blank"'evita que se abra el enlace sobre la página-->
+                    <li><a href="https://www.facebook.com" target="_blank">Facebook</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3>Mi cuenta</h3>
+                <ul>
+                    <li>Resumen</li>
+                    <li>Favoritos</li>
+                </ul>
+            </div>
+        </div>
+
+        <div>
+            <p>Copyright © 2026 - Karina Cuadra</p>
+            <p>Avenida Siempreviva 742 (742 Evergreen Terrace), CP 123, Springfield, CABA</p>
+        </div>
+    </footer>
+</body>
+
+</html>
